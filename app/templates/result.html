@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ML Prediction - Result</title>
+    <link rel="stylesheet" type="text/css" href="static/style.css">
+</head>
+<body>
+    <h1>Prediction Result</h1>
+    <p>The predicted Iris species is: <strong>{{ prediction }}</strong></p>
+    <h2>Prediction Probabilities:</h2>
+    <ul>
+        {% for species, probability in probabilities.items() %}
+        <li>{{ species }}: {{ probability }}</li>
+        {% endfor %}
+    </ul>
+    <a href="/">Try Again</a>
